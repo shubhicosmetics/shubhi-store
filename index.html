@@ -22,17 +22,17 @@ h1{font-size:clamp(34px,5vw,56px);line-height:1.15;margin:18px 0;color:var(--dee
 .hero p{font-size:17px;line-height:1.7;color:#624b56;max-width:620px}
 .hero-art{min-height:270px;border-radius:28px;background:linear-gradient(145deg,#f8a9c4,#fce3ed);display:grid;place-items:center;font-size:100px;box-shadow:0 20px 45px #a82a5a20}
 section{padding:55px 20px}.wrap{max-width:1120px;margin:auto}.heading{text-align:center;margin-bottom:28px}.heading h2{font-size:30px;color:var(--deep);margin:0 0 9px}.heading p{color:var(--muted);margin:0}
-.categories,.products,.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.categories,.products,.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.products{grid-template-columns:repeat(4,minmax(0,1fr))}.product-art{height:112px}.product-body{padding:13px}.product h3{min-height:38px}.product .price{font-size:12px;line-height:1.45}
 .tile,.product,.photo,.info{border:1px solid #f4dce5;border-radius:18px;background:#fff;padding:20px;text-align:center;box-shadow:0 8px 25px #641d3a08}
 .tile .emoji{font-size:36px}.tile h3{margin:10px 0 0;font-size:16px}
 .product{padding:0;overflow:hidden;text-align:left}.product-art{height:145px;background:var(--soft);display:grid;place-items:center;font-size:55px}
 .product-body{padding:16px}.product h3{font-size:17px;margin:0 0 7px}.price{color:var(--deep);font-weight:800;margin:0 0 13px}.smallbtn{display:inline-block;background:#25a75a;color:#fff;padding:9px 13px;border-radius:9px;font-size:13px;font-weight:700}
-.offer{background:linear-gradient(120deg,#8f1746,#d93672);color:#fff;border-radius:24px;padding:30px;text-align:center}.offer h2{font-size:28px;margin:0 0 10px}.offer p{line-height:1.6;margin:0}
+.shop-tools{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}.shop-tools input,.shop-tools select{flex:1;min-width:180px;padding:13px 15px;border:1px solid #efcbd9;border-radius:12px;font-size:15px;background:#fff}.product{position:relative}.product .addbtn{display:inline-block;margin:8px 0 0 7px;background:#8f1746;color:#fff;padding:9px 12px;border-radius:9px;font-size:13px;font-weight:700;border:0;cursor:pointer}.basket{margin-top:20px;padding:20px;border-radius:18px;background:#fff1f5;border:1px dashed #e8a6bd}.basket strong{color:#8f1746}.basket p{margin:8px 0;color:#75656d}.basket button{background:#20a65a;color:#fff;border:0;border-radius:10px;padding:11px 15px;font-weight:700;cursor:pointer}.trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.trust{background:#fff;border:1px solid #f4dce5;border-radius:14px;padding:15px;text-align:center;font-weight:700;color:#8f1746}.offer{background:linear-gradient(120deg,#8f1746,#d93672);color:#fff;border-radius:24px;padding:30px;text-align:center}.offer h2{font-size:28px;margin:0 0 10px}.offer p{line-height:1.6;margin:0}
 .gallery .photo{min-height:130px;background:#fff1f5;display:grid;place-items:center;font-size:46px}
 .contact{background:#fff7fa}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.info{text-align:left}.info h3{color:var(--deep);margin:0 0 10px}.info p{line-height:1.7;color:var(--muted)}
 footer{background:#321b27;color:#fff;text-align:center;padding:25px 16px;font-size:14px}
 .float{position:fixed;right:18px;bottom:18px;z-index:8;background:#20b65a;color:#fff;padding:14px 18px;border-radius:999px;box-shadow:0 8px 25px #0002;font-weight:800}
-@media(max-width:760px){nav{display:none}.hero-inner{grid-template-columns:1fr}.hero-art{min-height:190px;font-size:75px}.categories,.products,.gallery{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.hero{padding:42px 18px}section{padding:42px 16px}}
+@media(max-width:760px){nav{display:none}.hero-inner{grid-template-columns:1fr}.hero-art{min-height:190px;font-size:75px}.categories,.products,.gallery{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.trust-row{grid-template-columns:1fr}.hero{padding:42px 18px}section{padding:42px 16px}}
 </style>
 </head>
 <body>
@@ -51,24 +51,40 @@ footer{background:#321b27;color:#fff;text-align:center;padding:25px 16px;font-si
 </div></section>
 <section><div class="wrap"><div class="heading"><h2>हमारे यहाँ क्या मिलता है?</h2><p>अपनी जरूरत के अनुसार सामान चुनें</p></div>
 <div class="categories">
-<div class="tile"><div class="emoji">💄</div><h3>Cosmetics</h3></div><div class="tile"><div class="emoji">🧴</div><h3>Beauty Products</h3></div><div class="tile"><div class="emoji">🧸</div><h3>बच्चों के खिलौने</h3></div><div class="tile"><div class="emoji">🎁</div><h3>Gift Items</h3></div>
+<div class="tile"><div class="emoji">💄</div><h3>Cosmetics</h3></div><div class="tile"><div class="emoji">🧴</div><h3>Beauty Products</h3></div><div class="tile"><div class="emoji">🛒</div><h3>किराना सामान</h3></div><div class="tile"><div class="emoji">🏪</div><h3>जनरल स्टोर</h3></div><div class="tile"><div class="emoji">🧸</div><h3>बच्चों के खिलौने</h3></div><div class="tile"><div class="emoji">🎁</div><h3>Gift Items</h3></div>
 </div></div></section>
-<section id="products" style="background:#fffafd"><div class="wrap"><div class="heading"><h2>लोकप्रिय सामान</h2><p>कीमत और उपलब्धता WhatsApp पर पूछें</p></div>
-<div class="products">
-<div class="product"><div class="product-art">💄</div><div class="product-body"><h3>लिपस्टिक</h3><p class="price">कीमत पूछें</p><a class="smallbtn" href="https://wa.me/917860448035?text=Namaste%2C%20Lipstick%20ki%20keemat%20batayein" target="_blank">WhatsApp पर पूछें</a></div></div>
-<div class="product"><div class="product-art">🧴</div><div class="product-body"><h3>क्रीम व लोशन</h3><p class="price">कीमत पूछें</p><a class="smallbtn" href="https://wa.me/917860448035?text=Namaste%2C%20cream%20aur%20lotion%20ki%20keemat%20batayein" target="_blank">WhatsApp पर पूछें</a></div></div>
-<div class="product"><div class="product-art">🧸</div><div class="product-body"><h3>बच्चों के खिलौने</h3><p class="price">कीमत पूछें</p><a class="smallbtn" href="https://wa.me/917860448035?text=Namaste%2C%20toys%20ki%20keemat%20batayein" target="_blank">WhatsApp पर पूछें</a></div></div>
-<div class="product"><div class="product-art">🎁</div><div class="product-body"><h3>गिफ्ट आइटम</h3><p class="price">कीमत पूछें</p><a class="smallbtn" href="https://wa.me/917860448035?text=Namaste%2C%20gift%20items%20ki%20keemat%20batayein" target="_blank">WhatsApp पर पूछें</a></div></div>
-</div></div></section>
-<section id="offers"><div class="wrap"><div class="offer"><h2>🌟 खास ऑफर्स 🌟</h2><p>दुकान पर उपलब्ध ऑफर्स और नए सामान की जानकारी के लिए WhatsApp पर संपर्क करें।<br>ऑफर और कीमतें दुकान पर उपलब्धता के अनुसार बदल सकती हैं।</p><p style="margin-top:18px"><a class="btn" style="background:#fff;color:#8f1746" href="https://wa.me/917860448035?text=Namaste%2C%20aaj%20ke%20offers%20batayein" target="_blank">आज के ऑफर्स पूछें</a></p></div></div></section>
+<section id="products" style="background:#fffafd"><div class="wrap"><div class="heading"><h2>स्मार्ट शॉपिंग कॉर्नर 🛍️</h2><p>सामान खोजें, अपनी लिस्ट बनाएँ और एक क्लिक में WhatsApp भेजें</p></div><div class="shop-tools"><input id="productSearch" type="search" placeholder="जैसे: लिपस्टिक, चावल, साबुन खोजें…" aria-label="सामान खोजें"><select id="categoryFilter" aria-label="कैटेगरी चुनें"><option value="all">सभी कैटेगरी</option><option value="beauty">कॉस्मेटिक्स</option><option value="kirana">किराना</option><option value="general">जनरल स्टोर</option><option value="toys">खिलौने</option><option value="gifts">गिफ्ट</option></select></div>
+<div class="products" id="productsGrid"></div><div class="basket"><strong>🧺 मेरी शॉपिंग लिस्ट</strong><p id="basketText">अभी कोई सामान नहीं चुना गया है। ऊपर से सामान जोड़ें।</p><button id="sendList">WhatsApp पर पूरी लिस्ट भेजें</button></div><div class="trust-row"><div class="trust">💬 सीधे दुकानदार से बात</div><div class="trust">📍 लोकल दुकान का भरोसा</div><div class="trust">🎁 गिफ्ट और खिलौने भी</div></div></div></section>
+<section id="offers"><div class="wrap"><div class="offer"><h2>✨ Shubhi की पसंद ✨</h2><p>नए सामान, त्योहारों की खरीदारी और खास ऑफर्स की जानकारी सीधे WhatsApp पर पाएँ।<br>ऑफर और कीमतें दुकान पर उपलब्धता के अनुसार बदल सकती हैं।</p><p style="margin-top:18px"><a class="btn" style="background:#fff;color:#8f1746" href="https://wa.me/917860448035?text=Namaste%2C%20aaj%20ke%20offers%20batayein" target="_blank">आज के ऑफर्स पूछें</a></p></div></div></section>
 <section id="gallery"><div class="wrap"><div class="heading"><h2>फोटो गैलरी</h2><p>दुकान और प्रोडक्ट की तस्वीरें</p></div>
 <div class="gallery"><div class="photo">💅</div><div class="photo">🧸</div><div class="photo">🎀</div><div class="photo">🛍️</div></div>
-<p style="text-align:center;color:#887681;font-size:13px;margin-top:15px">यहाँ अपनी दुकान और असली प्रोडक्ट की तस्वीरें जोड़ें।</p></div></section>
+<p style="text-align:center;color:#887681;font-size:13px;margin-top:15px">यहाँ दिखाई गई सूची में आम तौर पर मिलने वाले सामान शामिल हैं। हर सामान की उपलब्धता और कीमत WhatsApp पर कन्फर्म करें।</p></div></section>
 <section class="contact" id="contact"><div class="wrap"><div class="heading"><h2>हमसे संपर्क करें</h2><p>दुकान पर आएँ या WhatsApp पर पूछें</p></div>
 <div class="contact-grid"><div class="info"><h3>📍 दुकान का पता</h3><p>बेलवा (बेलवाई) बाजार,<br>प्यारेपुर रोड, उत्तर प्रदेश</p><a class="smallbtn" href="https://www.google.com/maps/search/?api=1&query=Belwa+Belwai+Bazar+Pyarepur+Road+Uttar+Pradesh" target="_blank">Google Maps पर देखें</a></div>
 <div class="info"><h3>📞 WhatsApp संपर्क</h3><p>ऑर्डर, कीमत और सामान की उपलब्धता के लिए संपर्क करें।</p><a class="smallbtn" href="https://wa.me/917860448035" target="_blank">WhatsApp: 7860448035</a></div></div>
 </div></section>
 </main>
 <footer>© 2026 Shubhi Cosmetics & General Store<br><span style="opacity:.75">आपका स्वागत है 🌸</span></footer>
+<script>
+const products = [
+  ["beauty","लिपस्टिक","💄"],["beauty","काजल","🖤"],["beauty","आईलाइनर","✒️"],["beauty","नेल पॉलिश","💅"],["beauty","फेस पाउडर","🌸"],["beauty","फाउंडेशन","✨"],["beauty","क्रीम","🧴"],["beauty","लोशन","🧴"],["beauty","फेस वॉश","🫧"],["beauty","शैम्पू","🧴"],["beauty","हेयर ऑयल","🌿"],["beauty","कंडीशनर","🧴"],["beauty","बिंदी","🔴"],["beauty","चूड़ी","💠"],["beauty","कंघी","🪮"],["beauty","हेयर क्लिप","🎀"],["beauty","लिप बाम","💋"],["beauty","परफ्यूम","🌷"],
+  ["kirana","चावल","🍚"],["kirana","आटा","🌾"],["kirana","दाल","🫘"],["kirana","चीनी","🧂"],["kirana","नमक","🧂"],["kirana","खाने का तेल","🫗"],["kirana","चाय पत्ती","🍵"],["kirana","कॉफी","☕"],["kirana","हल्दी पाउडर","🟡"],["kirana","मिर्च पाउडर","🌶️"],["kirana","धनिया पाउडर","🌿"],["kirana","गरम मसाला","🥘"],["kirana","जीरा","🌱"],["kirana","राई","🌱"],["kirana","बिस्कुट","🍪"],["kirana","नमकीन","🥨"],["kirana","मैगी / नूडल्स","🍜"],["kirana","टॉफी","🍬"],["kirana","चॉकलेट","🍫"],["kirana","जैम","🍓"],["kirana","सॉस","🍅"],["kirana","पापड़","🥠"],
+  ["general","नहाने का साबुन","🧼"],["general","कपड़े धोने का साबुन","🧽"],["general","डिटर्जेंट पाउडर","🫧"],["general","टूथपेस्ट","🪥"],["general","टूथब्रश","🪥"],["general","हैंडवॉश","🧴"],["general","सैनिटाइज़र","🧴"],["general","टिश्यू पेपर","🧻"],["general","फिनाइल","🧹"],["general","झाड़ू","🧹"],["general","पोछा","🧹"],["general","बाल्टी","🪣"],["general","मग","🥤"],["general","प्लास्टिक डिब्बे","🥡"],["general","मोमबत्ती","🕯️"],["general","माचिस","🔥"],["general","बैटरी","🔋"],["general","अगरबत्ती","🪔"],["general","पूजा सामग्री","🙏"],["general","कॉपी","📒"],["general","पेन","🖊️"],["general","पेंसिल","✏️"],
+  ["toys","बच्चों की कार","🚗"],["toys","गुड़िया","🪆"],["toys","टेडी बियर","🧸"],["toys","गेंद","⚽"],["toys","खिलौना सेट","🧩"],["toys","झुनझुना","🎶"],["toys","बच्चों की पिचकारी","💦"],
+  ["gifts","गिफ्ट पैक","🎁"],["gifts","फोटो फ्रेम","🖼️"],["gifts","शुभकामना कार्ड","💌"],["gifts","गिफ्ट बैग","🛍️"],["gifts","सॉफ्ट टॉय","🧸"]
+];
+const chosen = new Set();
+const grid = document.getElementById("productsGrid");
+const searchBox = document.getElementById("productSearch");
+const categoryBox = document.getElementById("categoryFilter");
+function renderProducts(){
+  const q=searchBox.value.trim().toLocaleLowerCase("hi"), c=categoryBox.value;
+  const visible=products.filter(([cat,name])=>name.toLocaleLowerCase("hi").includes(q)&&(c==="all"||cat===c));
+  grid.innerHTML=visible.map(([cat,name,emoji])=>`<article class="product" data-category="${cat}"><div class="product-art">${emoji}</div><div class="product-body"><h3>${name}</h3><p class="price">कीमत दुकान से कन्फर्म करें</p><button class="addbtn" data-name="${name}">${chosen.has(name)?"✓ जुड़ गया":"+ लिस्ट में जोड़ें"}</button></div></article>`).join("");
+  grid.querySelectorAll(".addbtn").forEach(btn=>btn.addEventListener("click",()=>{chosen.add(btn.dataset.name);document.getElementById("basketText").textContent=[...chosen].join(" • ");btn.textContent="✓ जुड़ गया";}));
+}
+searchBox.addEventListener("input",renderProducts);categoryBox.addEventListener("change",renderProducts);renderProducts();
+document.getElementById("sendList").addEventListener("click",()=>{if(!chosen.size){alert("पहले अपनी लिस्ट में सामान जोड़ें।");return;}const msg="Namaste, mujhe ye saman chahiye: "+[...chosen].join(", ")+". Kripya price aur availability bata dein.";window.open("https://wa.me/917860448035?text="+encodeURIComponent(msg),"_blank");});
+</script>
 <a class="float" href="https://wa.me/917860448035?text=Namaste%2C%20mujhe%20saman%20order%20karna%20hai" target="_blank">WhatsApp Order</a>
 </body></html>
